@@ -10,7 +10,7 @@ const tagsRoutes = require('./routes/tags');
 const app = express();
 const PORT = process.env.PORT || 3001;
 
-app.use(cors({ origin: ['http://localhost:5173', 'http://localhost:4173'], credentials: true }));
+app.use(cors({ origin: ['http://localhost:5173','https://todo-client-pi-azure.vercel.app', 'http://localhost:4173'], credentials: true }));
 app.use(express.json());
 
 app.use('/api/auth', authRoutes);
